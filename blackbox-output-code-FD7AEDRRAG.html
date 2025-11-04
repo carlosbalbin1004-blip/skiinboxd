@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKIINBOX - Moda que te entiende</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/favicon.png" type="image/png"> <!-- Usa una versión simplificada del logo como favicon -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.png" alt="SKIINBOX Logo"> <!-- Placeholder: Crea un logo con icono de caja + corazón + texto -->
+            </div>
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#como-funciona">Cómo funciona</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#lookbook">Lookbook</a></li>
+                <li><a href="#test-estilo">Test de estilo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>SKIINBOX — Moda que te entiende</h1>
+            <p>Asesoría de estilo y prendas de alta costura seleccionadas para ti. Sin esfuerzo.</p>
+            <a href="#test-estilo" class="cta-primary">Hacer test de estilo</a>
+            <a href="#planes" class="cta-secondary">Ver planes</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/Gemini_Generated_Image_1onr721onr721onr.png" alt="Alta costura"> <!-- Usa una imagen del Drive -->
+        </div>
+    </section>
+
+    <section id="como-funciona" class="section reveal">
+        <h2>Cómo funciona</h2>
+        <div class="steps">
+            <div class="step">
+                <img src="images/Gemini_Generated_Image_4zx9uq4zx9uq4zx9.png" alt="Paso 1">
+                <h3>1. Crea tu perfil</h3>
+                <p>Llena un test de estilo interactivo para identificar tus gustos.</p>
+            </div>
+            <div class="step">
+                <img src="images/Gemini_Generated_Image_6561id6561id6561.png" alt="Paso 2">
+                <h3>2. Recibe sugerencias</h3>
+                <p>Un estilista humano + IA te envía outfits personalizados.</p>
+            </div>
+            <div class="step">
+                <img src="images/Gemini_Generated_Image_fv3aq4fv3aq4fv3a.png" alt="Paso 3">
+                <h3>3. Compra y recibe</h3>
+                <p>Elige, paga y recibe en casa. Devuelve lo que no te guste.</p>
+            </div>
+        </div>
+        <video autoplay loop muted>
+            <source src="images/video-loop.mp4" type="video/mp4"> <!-- Placeholder: Crea un video corto de 10-15s -->
+        </video>
+    </section>
+
+    <section id="planes" class="section reveal">
+        <h2>Planes de suscripción</h2>
+        <div class="plans">
+            <div class="plan">
+                <h3>Básico</h3>
+                <p>S/ 49/mes</p>
+                <ul>
+                    <li>2 sugerencias al mes</li>
+                    <li>Devoluciones gratis</li>
+                    <li>Acceso al lookbook</li>
+                </ul>
+                <a href="#" class="cta-primary">Suscribirme</a>
+            </div>
+            <div class="plan premium">
+                <h3>Estándar</h3>
+                <p>S/ 79/mes</p>
+                <ul>
+                    <li>4 sugerencias al mes</li>
+                    <li>Estilista dedicado</li>
+                    <li>Descuentos en marcas</li>
+                </ul>
+                <a href="#" class="cta-primary">Suscribirme</a>
+            </div>
+            <div class="plan">
+                <h3>Premium</h3>
+                <p>S/ 129/mes</p>
+                <ul>
+                    <li>6 sugerencias al mes</li>
+                    <li>Acceso prioritario</li>
+                    <li>Eventos exclusivos</li>
+                </ul>
+                <a href="#" class="cta-primary">Suscribirme</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="lookbook" class="section reveal">
+        <h2>Lookbook de alta costura</h2>
+        <div class="gallery">
+            <img src="images/Gemini_Generated_Image_hsh4qthsh4qthsh4.png" alt="Outfit 1">
+            <img src="images/Gemini_Generated_Image_qup5yxqup5yxqup5.png" alt="Outfit 2">
+            <img src="images/Gemini_Generated_Image_s2ojfls2ojfls2oj.png" alt="Outfit 3">
+            <!-- Agrega más imágenes del Drive -->
+        </div>
+    </section>
+
+    <section id="test-estilo" class="section reveal">
+        <h2>Test de estilo</h2>
+        <form id="style-test">
+            <label>Ocasiones principales:</label>
+            <select name="occasion">
+                <option>Oficina</option>
+                <option>Casual</option>
+                <option>Eventos</option>
+                <option>Deportivo</option>
+            </select>
+            <label>Colores preferidos:</label>
+            <input type="text" name="colors" placeholder="Ej: Neutros, Vibrantes">
+            <label>¿Qué priorizas?</label>
+            <select name="priority">
+                <option>Comodidad</option>
+                <option>Tendencia</option>
+                <option>Marca</option>
+                <option>Sostenibilidad</option>
+            </select>
+            <label>Presupuesto por prenda:</label>
+            <input type="number" name="budget">
+            <label>Tallas:</label>
+            <input type="text" name="sizes" placeholder="Arriba, Abajo, Calzado">
+            <label>¿Subir foto? (Opcional)</label>
+            <input type="file" name="photo">
+            <button type="submit">Enviar y ver sugerencias</button>
+        </form>
+        <div id="results" style="display:none;">
+            <p>Tu perfil: <span id="profile"></span></p>
+            <p>Sugerencias iniciales: 6 outfits personalizados.</p>
+        </div>
+    </section>
+
+    <section id="contacto" class="section reveal">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p>WhatsApp: +51 999 999 999 | Email: info@skiinbox.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 SKIINBOX. Todos los derechos reservados.</p>
+        <ul>
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Envíos</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
